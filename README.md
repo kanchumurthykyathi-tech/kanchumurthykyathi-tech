@@ -1,4 +1,4 @@
-![Kyathi Developer Banner](./github-banner.png)
+![Kyathi Developer Banner](github-banner.png.png)
 # 👋 Hi, I'm Kyathi Nandini Kanchumurthy!
 
 ### 💻 B.Tech Computer Science Student | Aspiring Software Developer
