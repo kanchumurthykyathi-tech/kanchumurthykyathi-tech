@@ -31,7 +31,6 @@
 Hello! I'm **Kyathi Nandini Kanchumurthy**, a Computer Science and Engineering student passionate about technology, programming and software development.
 
 - 🎓 Pursuing B.Tech in Computer Science and Engineering.
-- 🏫 Avanthi's Research and Technological Academy.
 - 📅 Graduation Year: 2027.
 - 💻 Interested in Software Engineering and Full Stack Development.
 - 🐍 Learning Python and programming concepts.
