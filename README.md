@@ -1,3 +1,6 @@
+<p align="center">
+  <img src="github-banner.png" width="100%" alt="Kyathi GitHub Banner"/>
+</p>
 # Hi there, I'm Kyathi Nandini Kanchumurthy! 👋
 
 ### 💻 B.Tech Computer Science Student | Aspiring Software Developer
