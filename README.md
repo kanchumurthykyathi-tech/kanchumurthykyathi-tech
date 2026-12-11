@@ -11,7 +11,6 @@
 ## 🌟 About Me
 
 - 🎓 Currently pursuing B.Tech in Computer Science and Engineering.
-- 🏫 Avanthi's Research and Technological Academy.
 - 📅 Graduation Year: 2027.
 - 💻 Interested in Software Development and Full Stack Development.
 - 🐍 Learning and working with Python and JavaScript.
