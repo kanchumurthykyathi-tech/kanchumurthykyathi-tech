@@ -1,152 +1,167 @@
-\<!-- ===================================== -->
+# 👋 Hi, I'm Kyathi Nandini Kanchumurthy!
 
-\<!-- KYATHI NANDINI KANCHUMURTHY - PROFILE -->
+### 💻 B.Tech Computer Science Student | Aspiring Software Developer
 
-\<!-- ===================================== -->
+![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=2563EB&center=true&vCenter=true&width=650&lines=Python+Developer;Full+Stack+Development+Learner;Exploring+Artificial+Intelligence;Building+Creative+Projects;Always+Learning+and+Growing)
 
-\<p align="center">
-&#x20; \<img src="./github-banner.png" width="100%" alt="Kyathi Nandini Kanchumurthy - Developer Banner"/>
-\</p>
-
-\<h1 align="center">Hi 👋, I'm Kyathi Nandini Kanchumurthy\</h1>
-
-\<h3 align="center">B.Tech CSE Student | Aspiring Software Developer\</h3>
-
-\<p align="center">
-&#x20; \<img src="[https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=2563EB&center=true&vCenter=true&width=650&lines=Python+Developer;Full+Stack+Development+Learner;Exploring+Artificial+Intelligence;Building+Innovative+Projects;Always+Learning+and+Growing](https://readme-typing-svg.demolab.com?font=Fira+Code\&weight=600\&size=22\&pause=1000\&color=2563EB\&center=true\&vCenter=true\&width=650\&lines=Python+Developer;Full+Stack+Development+Learner;Exploring+Artificial+Intelligence;Building+Innovative+Projects;Always+Learning+and+Growing)" alt="Typing animation"/>
-\</p>
-
-\<p align="center">
-&#x20; \<a href="[https://github.com/kanchumurthykyathi-tech](https://github.com/kanchumurthykyathi-tech)">
-&#x20;   \<img src="[https://komarev.com/ghpvc/?username=kanchumurthykyathi-tech&label=Profile%20Views&color=2563eb&style=flat](https://komarev.com/ghpvc/?username=kanchumurthykyathi-tech\&label=Profile%20Views\&color=2563eb\&style=flat)" alt="Profile views"/>
-&#x20; \</a>
-&#x20; \<img src="[https://img.shields.io/badge/Graduation-2027-blue?style=flat](https://img.shields.io/badge/Graduation-2027-blue?style=flat)" alt="Graduation 2027"/>
-&#x20; \<img src="[https://img.shields.io/badge/Open%20To-Opportunities-success?style=flat](https://img.shields.io/badge/Open%20To-Opportunities-success?style=flat)" alt="Open to opportunities"/>
-\</p>
+![Profile Views](https://komarev.com/ghpvc/?username=kanchumurthykyathi-tech&label=Profile%20Views&color=blue&style=flat)
+![Graduation](https://img.shields.io/badge/Graduation-2027-blue)
+![Open to Opportunities](https://img.shields.io/badge/Open%20To-Opportunities-success)
 
 ---
 
-## 👩‍💻 About Me
+## 🌟 About Me
 
-Hello! I'm **Kyathi Nandini Kanchumurthy**, a Computer Science and Engineering student passionate about technology, programming and software development.
+Hello! I'm **Kyathi Nandini Kanchumurthy**, a Computer Science and Engineering student who enjoys learning new technologies and building practical applications.
 
 - 🎓 Pursuing B.Tech in Computer Science and Engineering.
 - 📅 Graduation Year: 2027.
-- 💻 Interested in Software Engineering and Full Stack Development.
+- 💻 Interested in Software Development and Full Stack Development.
 - 🐍 Learning Python and programming concepts.
-- 🌐 Exploring frontend and backend development.
-- 🤖 Interested in Artificial Intelligence and Generative AI.
-- 🚀 Enjoy building practical projects and exploring new technologies.
-- 🎯 Looking for opportunities to learn, contribute and grow.
+- 🌐 Exploring Web Development.
+- 🤖 Exploring Artificial Intelligence and Generative AI.
+- 🚀 Passionate about developing innovative projects.
+- 🎯 Open to internships and entry-level opportunities.
 
-**My goal:** To become a skilled software developer by continuously learning and building meaningful applications.
+**My Goal:** To become a skilled software developer by continuously learning, experimenting and building meaningful projects.
 
 ---
 
-## 🛠️ Technical Skills
+## 💻 Technical Skills
 
 ### Programming Languages
 
-\<p>   \<img src="[https://skillicons.dev/icons?i=python,js](https://skillicons.dev/icons?i=python,js)" alt="Python and JavaScript"/> \</p>
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
+![C](https://img.shields.io/badge/C-A8B9CC?style=for-the-badge&logo=c&logoColor=black)
 
 ### Frontend Development
 
-\<p>   \<img src="[https://skillicons.dev/icons?i=html,css,react](https://skillicons.dev/icons?i=html,css,react)" alt="HTML CSS React"/> \</p>
+![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
+![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
+![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
 
-### Backend Development
+### Backend and Database
 
-\<p>   \<img src="[https://skillicons.dev/icons?i=nodejs,express,flask](https://skillicons.dev/icons?i=nodejs,express,flask)" alt="Node Express Flask"/> \</p>
+![Python](https://img.shields.io/badge/Python_Backend-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![Flask](https://img.shields.io/badge/Flask-000000?style=for-the-badge&logo=flask&logoColor=white)
+![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white)
 
-### Tools and Platforms
+### Tools and Technologies
 
-\<p>   \<img src="[https://skillicons.dev/icons?i=git,github,vscode,mongodb](https://skillicons.dev/icons?i=git,github,vscode,mongodb)" alt="Git GitHub VS Code MongoDB"/> \</p>
-
-### AI Technologies
-
-\<p>   \<img src="[https://img.shields.io/badge/Generative%20AI-Exploring-blueviolet?style=for-the-badge](https://img.shields.io/badge/Generative%20AI-Exploring-blueviolet?style=for-the-badge)"/>   \<img src="[https://img.shields.io/badge/Ollama-Exploring-black?style=for-the-badge](https://img.shields.io/badge/Ollama-Exploring-black?style=for-the-badge)"/>   \<img src="[https://img.shields.io/badge/LLMs-Learning-blue?style=for-the-badge](https://img.shields.io/badge/LLMs-Learning-blue?style=for-the-badge)"/> \</p>
+![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
+![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
+![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white)
+![Ollama](https://img.shields.io/badge/Ollama-000000?style=for-the-badge&logo=ollama&logoColor=white)
 
 ---
 
-## 🚀 Featured Projects
+## 🚀 My Featured Projects
 
-### 1. 🎓 Smart Campus Management System
+### 🎓 1. Smart Campus Management System
 
-A web-based project focused on providing a centralized platform for campus-related information and management.
+A web-based campus management project designed to provide a centralized platform for campus-related information and services.
 
-**Technologies:** React.js, JavaScript, Node.js, Express.js.
+**Key Highlights:**
+- Interactive dashboard.
+- Organized campus information.
+- User-friendly interface.
+- React-based frontend.
 
+**Technologies:** React.js, JavaScript and Web Technologies.
 
+[![View Project](https://img.shields.io/badge/VIEW_PROJECT-181717?style=for-the-badge&logo=github)](https://github.com/kanchumurthykyathi-tech/smartcampus)
 
-### 2. 🤖 Agentic AI Based Competitive Analysis
+---
 
-An AI-based project exploring automated competitive analysis using multiple AI agents.
+### 🤖 2. Agentic AI Based Competitive Analysis
 
-**Technologies:** Python, Flask, Ollama.
+An AI-powered project designed to explore automated competitive analysis using multiple AI agents.
 
+**Key Highlights:**
+- Agent-based analysis workflow.
+- AI-powered information processing.
+- Competitive insights.
+- Local LLM integration.
 
+**Technologies:** Python, Flask and Ollama.
 
-### 3. 🎮 Tic Tac Toe Python
+[![View Project](https://img.shields.io/badge/VIEW_PROJECT-6C3483?style=for-the-badge&logo=github)](https://github.com/kanchumurthykyathi-tech/agentic-competitive-analysis)
 
-A beginner-friendly Python game featuring two-player gameplay, win detection and draw detection.
+---
+
+### 🎮 3. Tic Tac Toe – Python
+
+A beginner-friendly Python game featuring two-player gameplay, win checking and draw detection.
 
 **Technology:** Python.
 
+[![View Project](https://img.shields.io/badge/VIEW_PROJECT-239B56?style=for-the-badge&logo=github)](https://github.com/kanchumurthykyathi-tech/tic-tac-toe-python)
 
+---
 
-### 4. 🐍 Snake Game
+### 🐍 4. Snake Game
 
 A Python implementation of the classic Snake Game.
 
 **Technology:** Python.
 
-
+[![View Project](https://img.shields.io/badge/VIEW_PROJECT-2874A6?style=for-the-badge&logo=github)](https://github.com/kanchumurthykyathi-tech/snake_game)
 
 ---
 
 ## 📊 GitHub Statistics
 
-\<p align="center">
-&#x20; \<img height="180" src="[https://github-readme-stats.vercel.app/api?username=kanchumurthykyathi-tech&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github](https://github-readme-stats.vercel.app/api?username=kanchumurthykyathi-tech\&show_icons=true\&theme=tokyonight\&hide_border=true\&rank_icon=github)" alt="GitHub statistics"/>
-&#x20; \<img height="180" src="[https://github-readme-stats.vercel.app/api/top-langs/?username=kanchumurthykyathi-tech&layout=compact&theme=tokyonight&hide_border=true](https://github-readme-stats.vercel.app/api/top-langs/?username=kanchumurthykyathi-tech\&layout=compact\&theme=tokyonight\&hide_border=true)" alt="Most used languages"/>
-\</p>
+![GitHub Stats](https://github-readme-stats.vercel.app/api?username=kanchumurthykyathi-tech&show_icons=true&theme=tokyonight&hide_border=true)
 
-## 🔥 GitHub Contribution Streak
+![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=kanchumurthykyathi-tech&layout=compact&theme=tokyonight&hide_border=true)
 
-\<p align="center">   \<img src="[https://streak-stats.demolab.com?user=kanchumurthykyathi-tech&theme=tokyonight&hide_border=true](https://streak-stats.demolab.com?user=kanchumurthykyathi-tech\&theme=tokyonight\&hide_border=true)" alt="GitHub contribution streak"/> \</p>
+---
+
+## 🔥 Contribution Streak
+
+![GitHub Streak](https://streak-stats.demolab.com?user=kanchumurthykyathi-tech&theme=tokyonight&hide_border=true)
+
+---
 
 ## 📈 Contribution Activity
 
-\<p align="center">
-&#x20; \<img src="[https://github-readme-activity-graph.vercel.app/graph?username=kanchumurthykyathi-tech&theme=tokyo-night&hide_border=true](https://github-readme-activity-graph.vercel.app/graph?username=kanchumurthykyathi-tech\&theme=tokyo-night\&hide_border=true)" width="100%" alt="Contribution activity graph"/>
-\</p>
+![Activity Graph](https://github-readme-activity-graph.vercel.app/graph?username=kanchumurthykyathi-tech&theme=tokyo-night&hide_border=true)
 
 ---
 
-## 🤝 Connect With Me
+## 🏆 My Developer Journey
 
-\<p align="center">
-&#x20; \<a href="[https://github.com/kanchumurthykyathi-tech](https://github.com/kanchumurthykyathi-tech)">
-&#x20;   \<img src="[https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/GitHub-181717?style=for-the-badge\&logo=github\&logoColor=white)" alt="GitHub"/>
-&#x20; \</a>
-&#x20; \<a href="[https://www.linkedin.com/in/kyathi-kanchumurthy/](https://www.linkedin.com/in/kyathi-kanchumurthy/)">
-&#x20;   \<img src="[https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge\&logo=linkedin\&logoColor=white)" alt="LinkedIn"/>
-&#x20; \</a>
-&#x20; \<a href="mailto\:kanchumurthykyathi\@gmail.com">
-&#x20;   \<img src="[https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white](https://img.shields.io/badge/Email-EA4335?style=for-the-badge\&logo=gmail\&logoColor=white)" alt="Email"/>
-&#x20; \</a>
-\</p>
+| Stage | My Journey |
+|---|---|
+| 🎓 Learning | Computer Science and Engineering |
+| 💻 Practicing | Programming and Problem Solving |
+| 🌐 Exploring | Full Stack Development |
+| 🤖 Discovering | Artificial Intelligence and Generative AI |
+| 🚀 Building | Practical Software Projects |
+| 🎯 Growing | Preparing for Software Engineering Opportunities |
 
 ---
 
-## 🌱 My Developer Journey
+## 🤝 Let's Connect!
 
-\<p align="center">
-&#x20; \<b>Learn 💡 | Code 💻 | Build 🚀 | Improve 🌟\</b>
-\</p>
+I'm always interested in connecting with developers, learning from others and exploring new opportunities.
 
-\<p align="center">   Thank you for visiting my GitHub profile!   \<br/>   Feel free to explore my repositories and connect with me. \</p>
+[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/kanchumurthykyathi-tech)
 
-\<p align="center">   \<i>"Great things are built one line of code at a time."\</i> \</p>
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/kyathi-kanchumurthy)
 
-\<h3 align="center">💙 Keep Learning. Keep Building. Keep Growing.\</h3>
+[![Email](https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:kanchumurthykyathi@gmail.com)
 
+---
+
+## 🌱 My Philosophy
+
+**Learn 💡 | Practice 💻 | Build 🚀 | Innovate ✨**
+
+*"Every expert was once a beginner. Every great project starts with a single line of code."*
+
+### 💙 Thanks for Visiting My Profile!
+
+⭐ Feel free to explore my repositories, check out my projects and connect with me!
